@@ -1,0 +1,26 @@
+# Local operating-system and editor files
+.DS_Store
+.idea/
+xcuserdata/
+*.xcuserstate
+local.properties
+*.bak
+
+# Local dependencies and build outputs
+node_modules/
+.gradle/
+build/
+release/
+*.apk
+*.aab
+*.ipa
+
+# Signing credentials and environment secrets
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*

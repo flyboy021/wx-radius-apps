@@ -1,0 +1,9 @@
+{
+  "appId": "com.flyboy021.wxradius",
+  "appName": "Vicinity",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

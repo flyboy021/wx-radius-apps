@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Vicinity</string>
+    <string name="title_activity_main">Vicinity</string>
+    <string name="package_name">com.flyboy021.wxradius</string>
+    <string name="custom_url_scheme">com.flyboy021.wxradius</string>
+</resources>
